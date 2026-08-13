@@ -1,0 +1,46 @@
+{
+  "http": {
+    "timeout_seconds": 20,
+    "user_agent": "paper-search-engine/0.1 (+mailto:your-email@example.com)",
+    "max_retries": 2
+  },
+  "search": {
+    "default_limit": 10,
+    "full_text_keywords": ["Code availability", "Data availability", "software availability"]
+  },
+  "providers": {
+    "openalex": {
+      "enabled": true,
+      "base_url": "https://api.openalex.org",
+      "mailto": "your-email@example.com"
+    },
+    "crossref": {
+      "enabled": true,
+      "base_url": "https://api.crossref.org",
+      "mailto": "your-email@example.com"
+    },
+    "arxiv": {
+      "enabled": true,
+      "base_url": "https://export.arxiv.org/api/query"
+    },
+    "openreview": {
+      "enabled": true,
+      "base_url": "https://api2.openreview.net"
+    },
+    "semantic_scholar": {
+      "enabled": true,
+      "base_url": "https://api.semanticscholar.org/graph/v1",
+      "api_key_env": "SEMANTIC_SCHOLAR_API_KEY"
+    },
+    "unpaywall": {
+      "enabled": true,
+      "base_url": "https://api.unpaywall.org/v2",
+      "email": "your-email@example.com"
+    },
+    "github": {
+      "enabled": true,
+      "base_url": "https://api.github.com",
+      "token_env": "GITHUB_TOKEN"
+    }
+  }
+}
